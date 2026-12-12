@@ -96,3 +96,15 @@ footer{
     height: auto;
     transition: 2s;
 }
+
+@media screen and (max-width: 600px){
+    header{
+        flex-direction: column;
+    }
+    .menu ul{
+        flex-direction: row;
+    }
+    #logo{
+        display: none;
+    }
+}
