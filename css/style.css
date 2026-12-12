@@ -105,6 +105,7 @@ footer{
         flex-direction: row;
     }
     #logo{
-        display: none;
+        align-items: center;
+        max-width: 30%;
     }
 }
